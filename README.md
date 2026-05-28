@@ -3,7 +3,7 @@
 An interactive crime analytics dashboard built using Tableau and deployed as a static website using GitHub Pages.
 
 Live Demo:  
-https://upadhyayayush913-tech.github.io/Crime-Database-Dashboard/
+https://arthamsinha.github.io/Tableau_miniproject/
 
 ---
 
